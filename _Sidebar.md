@@ -1,5 +1,10 @@
 - [Home](https://github.com/simagix/hummingbird/wiki)
 - Use Cases
-  - [Filtering]()
-  - [Simulator]()
+  - [Quick Start]()
+  - [Cluster Transformation]()
+  - [Filtering Data]()
+  - [Rename Collections]()
+  - [Masking Data]()
+  - [Oplogs Test]()
+  - [Simulation]()
   - [Kubernetes]()
